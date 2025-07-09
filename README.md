@@ -5,7 +5,7 @@
 👨‍💻 &nbsp;I am currently unemployed\
 💡 &nbsp;I like to code new products built for the consumer\
 🎓 &nbsp;I'm currently in Middle School\
-🌱 &nbsp;I'm on track for learning more about React, Backend, and Machine Learning.\
+🌱 &nbsp;I'm on track for learning more about AI and Machine Learning.\
 ✍️ &nbsp;In my free time, I enjoy speedcubing and hanging out with friends\
 ✉️ &nbsp;You can shoot me an email at theochen16@gmail.com! I'll try to respond as soon as I can.
 
