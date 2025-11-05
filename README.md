@@ -3,11 +3,11 @@
 ### 👨🏻‍💻 &nbsp;About Me
 
 👨‍💻 &nbsp;I am currently unemployed\
-💡 &nbsp;I like to code new products built for the consumer\
+💡 &nbsp;I like to build new products designed for the consumer\
 🎓 &nbsp;I'm currently in Middle School\
-🌱 &nbsp;I'm on track for learning more about AI and Machine Learning.\
-✍️ &nbsp;In my free time, I enjoy playing basketball and hanging out with friends\
-✉️ &nbsp;You can shoot me an email at theochen16+work@gmail.com! I'll try to respond as soon as I can.
+🌱 &nbsp;I'm on track for learning more about AI and Machine Learning\
+✍️ &nbsp;In my free time, I enjoy playing basketball, coding, and hanging out with friends\
+✉️ &nbsp;If you need to contact me, you can shoot me an email at theochen16+work@gmail.com
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
@@ -29,7 +29,6 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)&nbsp;
 ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)&nbsp;
 ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)&nbsp;
-![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white&style=for-the-badge)&nbsp;
 
 ### ⚙️ &nbsp;GitHub Analytics
 
