@@ -4,7 +4,7 @@
 
 👨‍💻 &nbsp;I am currently unemployed\
 💡 &nbsp;I like to build new products designed for the consumer\
-🎓 &nbsp;I'm currently in Middle School\
+🎓 &nbsp;I'm currently attending Brookline High School\
 🌱 &nbsp;I'm on track for learning more about AI and Machine Learning\
 ✍️ &nbsp;In my free time, I enjoy playing basketball, coding, and hanging out with friends\
 ✉️ &nbsp;If you need to contact me, you can shoot me an email at theochen16+work@gmail.com
